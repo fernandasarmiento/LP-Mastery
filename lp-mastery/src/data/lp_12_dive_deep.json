@@ -1,0 +1,56 @@
+{
+  "id": "LP-12",
+  "name": "Dive Deep",
+  "title": "Dive Deep: Comprender los detalles",
+  "territoryName": "The Crystal Caves",
+  "accentColor": "#7A5CFA",
+  "mascotName": "Deep Octopus",
+  "description": "Los líderes operan en todos los niveles, se mantienen conectados a los detalles y auditan con frecuencia. No hay tarea que esté por debajo de ellos.",
+  "stations": [
+    {
+      "id": "station-1",
+      "name": "Comprender",
+      "subtitle": "Investigación Multinivel",
+      "description": "Domina el análisis multinivel. El principio de Comprender exige que bajes hasta el átomo del problema. Entiende la conexión entre el click del cliente y el servidor en la nube.",
+      "icon": "layers",
+      "xp": 25,
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "station-2",
+      "name": "Explorar",
+      "subtitle": "Ejemplo Práctico #1",
+      "description": "Analiza rutas ineficientes y cargos ocultos examinando datos crudos. Entiende por qué las estadísticas agregadas pueden ocultar problemas críticos.",
+      "icon": "search",
+      "xp": 25,
+      "estimatedMinutes": 15
+    },
+    {
+      "id": "station-3",
+      "name": "Aplicar",
+      "subtitle": "Escenario Crítico de Negocios",
+      "description": "Toma decisiones basadas en datos detallados frente a una caída de ventas misteriosa en lugar de aceptar explicaciones superficiales.",
+      "icon": "psychology",
+      "xp": 25,
+      "estimatedMinutes": 12
+    },
+    {
+      "id": "station-4",
+      "name": "Dominar",
+      "subtitle": "STAR Builder",
+      "description": "Aprende a estructurar tus logros y narrativa profesional utilizando la metodología STAR (Situación, Tarea, Acción, Resultado) con foco cuantitativo.",
+      "icon": "auto_fix",
+      "xp": 25,
+      "estimatedMinutes": 20
+    },
+    {
+      "id": "station-5",
+      "name": "Desafío Final",
+      "subtitle": "Simulación con Elara AI",
+      "description": "Ponte a prueba en una simulación de entrevista interactiva con Elara, la Coach de Inteligencia Artificial que analizará tu enfoque de Dive Deep.",
+      "icon": "emoji_events",
+      "xp": 50,
+      "estimatedMinutes": 25
+    }
+  ]
+}
